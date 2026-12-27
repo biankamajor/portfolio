@@ -1,3 +1,3 @@
-# App neve: Animatrix
+# App neve: music_vibe
 
-## App leírása: egy app jobb animatichoz
+## App leírása: zene ajánlások adott hangulathoz
