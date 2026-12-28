@@ -10,7 +10,7 @@ Interjú -Regina
 - hogyis mondjam, én hűséges vagyok a zenei izlésemhez "kaotikus és hűséges"
 
 4. Használnál egy hangulatalapú zene ajánló alkalmazást?
--igen használnék
+- igen használnék
 
 5. Milyen funkciót látnál szívesen egy ilyen alkalmazásban?
 - véletlen szerű sorrend, kiválogatja az era zenéket
