@@ -1,4 +1,4 @@
-# App neve: music_vibe
+# App neve: Moodify
 
 ## App leírása: zene ajánlások adott hangulathoz
 
