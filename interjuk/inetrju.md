@@ -1,4 +1,4 @@
-Interjú -Regina
+Interjú 1
 
 1. Milyen gyakran hallgatsz zenét?
 - Eléggé sokszor
