@@ -38,4 +38,4 @@ Az interjúk után kitöltendő.
 
 ## Figma-prototípus
 
-[Prototípus megnyitása](https://www.figma.com/proto/qh6173AFf0d20P3qaJoQKr/Untitled?node-id=0-1&t=yBRLCL383phnmdTp-1)
+[Prototípus megnyitása](https://www.figma.com/proto/qh6173AFf0d20P3qaJoQKr/Moodify?node-id=0-1&t=MVixb0DJWDVIX1yb-1)
